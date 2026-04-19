@@ -1,6 +1,5 @@
-import { redirect } from "next/navigation"
-import { defaultLocale } from "@/i18n"
+import { redirect } from "next/navigation";
 
-export default function HomePage() {
-  redirect(`/${defaultLocale}/dashboard`)
+export default function RootPage() {
+  redirect("/dashboard");
 }
